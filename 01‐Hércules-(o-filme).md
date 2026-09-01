@@ -1,4 +1,4 @@
-# Hércules (filme)
+# Hércules
 
 Hércules é um filme de animação dos estúdios Disney lançado originalmente em 14 de junho de 1997 nos cinemas norte-americanos. Embora tenha sido o menor êxito da era de ouro da Disney que se estendeu de 1989 a 1999, Hércules teve um considerável sucesso de bilheteria e crítica. É também o único filme do estúdio a ser fortemente inspirado na mitologia grega.
 
