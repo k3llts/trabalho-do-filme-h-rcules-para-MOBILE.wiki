@@ -1,5 +1,7 @@
 # **PAGINAS DO APP**
 
+Aqui é explicado detalhadamente como sera realizado cada página da aplicação com visualização de uma prévia.
+
 ***
 
 ## Tela Home
